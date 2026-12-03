@@ -2,6 +2,22 @@
 
 Todas las versiones relevantes de **Luz Extremadura**. El proyecto sigue [Versionado Semántico](https://semver.org/lang/es/).
 
+## [1.3.3] — 2026-12-04
+
+Resolución integral de la caché obsoleta en navegador y en la PWA instalada en Android: el HTML y los datos PVPC se sirven ahora siempre con estrategia **`network-first` + revalidación `ETag` (`cache: "no-cache"`)**, incorporando además el endpoint ligero `/datos/version.json` y auto-recarga transparente tanto al cambiar de día como al publicarse la previsión de mañana (~21:45 CET).
+
+### Corregido y Mejorado
+
+- **Service Worker con `network-first` para HTML y `/datos/` ([`public/sw.js`](public/sw.js))**:
+  - Elevación de `CACHE_NAME` a `luz-extremadura-v1.3.3` y retirada de `/` de `STATIC_ASSETS` para evitar servir HTML antiguo cacheado en la primera visita.
+  - Estrategia **`network-first` con `{ cache: "no-cache" }`** tanto para navegaciones HTML (`mode === "navigate"` / `text/html`) como para `/datos/`, revalidando siempre el `ETag` de GitHub Pages y reservando la caché exclusivamente como respaldo offline.
+  - Gestión segura de redirecciones en navegación (`Response.redirect`) y exclusión de peticiones externas.
+  - Tratamiento **solo red (`network-only`)** para `/datos/version.json` para detectar inmediatamente cualquier nueva publicación.
+- **Auto-actualización transparente para navegador y PWA en Android ([`src/pages/datos/version.json.ts`](src/pages/datos/version.json.ts), [`src/layouts/BaseLayout.astro`](src/layouts/BaseLayout.astro) y [`src/pages/index.astro`](src/pages/index.astro))**:
+  - Nuevo endpoint estático [`/datos/version.json`](src/pages/datos/version.json.ts) (~90 bytes) generado en compilación con `generadoEl`, `fechaHoy` y `tieneManana` directamente desde `precios_luz_hoy.json`, permitiendo detectar tanto el cambio de día como la aparición de los precios de mañana por la noche.
+  - Registro del Service Worker con `{ updateViaCache: "none" }`, comprobación automática de frescura al cargar, al volver a primer plano (`visibilitychange`), al restaurar desde `bfcache` (`pageshow`) y ante cambios de controlador (`controllerchange`), con recarga única protegida contra bucles mediante `sessionStorage`.
+  - Retirada de la comprobación redundante sin protección anti-bucle en [`src/pages/index.astro`](src/pages/index.astro), conservando el refresco en vivo de la hora actual (`actualizarHoraActual`).
+
 ## [1.3.2] — 2026-11-18
 
 Actualización de la tarjeta social Open Graph (`og-image.png`) para mostrar el dominio propio oficial `luzextremadura.es` en las previsualizaciones de redes sociales y mensajería.

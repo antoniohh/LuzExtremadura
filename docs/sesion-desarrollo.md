@@ -91,3 +91,10 @@ El proyecto nace con el propósito de trasladar el modelo de éxito, rendimiento
 ### 3.10. Versión 1.3.2 (2026-11-18) — Actualización del Dominio en Tarjeta Social Open Graph
 - Actualización del dominio rotulado en la creatividad social Open Graph (`public/assets/og-image.png`, `1200×630 px`), sustituyendo `luz.antoniohorrillo.com` por `luzextremadura.es` con tipografía corporativa `Inter` y preservación íntegra del diseño original.
 - Actualización de `AGENTS.md`, `README.md`, `CHANGELOG.md` y artefactos de distribución en `release/`.
+
+### 3.11. Versión 1.3.3 (2026-12-04) — Frescura Automática de Datos en Navegador y PWA Android
+- Refactorización de `public/sw.js` (`CACHE_NAME = "luz-extremadura-v1.3.3"`): retirada de `/` de `STATIC_ASSETS`, estrategia `network-first` con `{ cache: "no-cache" }` para navegación HTML (`mode === "navigate"`) y `/datos/` (revalidación inmediata de `ETag` en GitHub Pages con respaldo offline), modo *network-only* para `/datos/version.json` y manejo seguro de redirecciones.
+- Creación del endpoint estático ligero `src/pages/datos/version.json.ts` (`/datos/version.json`) sincronizado en compilación con `generadoEl`, `fechaHoy` y `tieneManana` de `precios_luz_hoy.json`.
+- Incorporación en `src/layouts/BaseLayout.astro` del registro del SW con `{ updateViaCache: "none" }` y comprobación automática de frescura en `load`, `visibilitychange`, `pageshow` y `controllerchange`, con recarga automática única protegida contra bucles mediante `sessionStorage` para detectar sin F5 tanto el cambio de día como la publicación nocturna de mañana.
+- Retirada de la comprobación redundante sin protección anti-bucle en `src/pages/index.astro`, manteniendo el refresco en vivo de la hora actual (`actualizarHoraActual`).
+- Empaquetado final en `release/luz-extremadura-v1.3.3.zip`, `release/luz-extremadura-v1.3.3.zip.sha256` y `release/RELEASE_NOTES_v1.3.3.md`.

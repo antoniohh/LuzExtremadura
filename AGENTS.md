@@ -37,6 +37,9 @@ Este documento define las reglas operativas, de arquitectura y de publicación d
 - Los datos diarios y de mañana provienen del archivo oficial `archive 70` de Red Eléctrica de España (REE / e·sios: `https://api.esios.ree.es/archives/70/download_json?locale=es`).
 - `scripts/actualizar_precios_luz.mjs` (`npm run actualizar:hoy`) descarga los precios horarios del PVPC (término de facturación `PCB`), calcula estadísticas horarias (mínimo, máximo, media), categoriza semáforos (Barata, Media, Cara) y tramos (Punta, Llano, Valle), y guarda el resultado en `public/datos/precios_luz_hoy.json`.
 - El workflow `.github/workflows/deploy.yml` se ejecuta automáticamente todos los días a las **15:51 UTC (16:51 CET)** (para compensar el retardo de colas y publicar sobre las **21:45 CET** la previsión de mañana) y a las **00:24 UTC (01:24 CET)** como refresco de seguridad, así como en cada `push` a `main`.
+- **Frescura de datos y PWA (`public/sw.js`, `src/pages/datos/version.json.ts` y `src/layouts/BaseLayout.astro`):**
+  - El Service Worker debe servir siempre **navegación HTML y `/datos/` con estrategia `network-first` + `{ cache: "no-cache" }`** (nunca `cache-first` para `/`, ya que los precios PVPC están incrustados en el HTML estático), reservando la caché únicamente como respaldo offline y dejando `/datos/version.json` como *network-only*.
+  - El cliente registra `/sw.js` con `{ updateViaCache: "none" }` y comprueba `/datos/version.json` (`generadoEl`) al cargar, al volver a primer plano (`visibilitychange`) y en `pageshow` (`bfcache`) para recargar automáticamente una sola vez (protegido por `sessionStorage`) cuando exista una nueva publicación diaria o de precios de mañana.
 
 ---
 

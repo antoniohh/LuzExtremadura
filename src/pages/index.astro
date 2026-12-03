@@ -653,19 +653,6 @@ function fmtKwh(val: number | undefined) {
     }
   }
 
-  function getMadridDate() {
-    try {
-      return new Intl.DateTimeFormat("en-CA", {
-        timeZone: "Europe/Madrid",
-        year: "numeric",
-        month: "2-digit",
-        day: "2-digit",
-      }).format(new Date());
-    } catch (e) {
-      return "";
-    }
-  }
-
   function actualizarHoraActual() {
     const currentHour = getMadridHour();
     const currentCard = document.querySelector(`[data-hour-card="${currentHour}"]`) as HTMLElement | null;
@@ -721,28 +708,7 @@ function fmtKwh(val: number | undefined) {
     }
   }
 
-  // Comprobar si el día en curso en Madrid no coincide con la fecha compilada
-  function verificarFechaActual() {
-    const hero = document.getElementById("seccion-hero");
-    const fechaCompilada = hero?.dataset?.fecha;
-    const fechaMadrid = getMadridDate();
-
-    if (fechaCompilada && fechaMadrid && fechaCompilada !== fechaMadrid) {
-      // Intentar refrescar datos desde public/datos/precios_luz_hoy.json
-      fetch("/datos/precios_luz_hoy.json?v=" + Date.now())
-        .then((res) => res.json())
-        .then((data) => {
-          if (data?.hoy?.fecha === fechaMadrid) {
-            // Si el JSON en el servidor ya tiene el día actual, recargar suavemente
-            window.location.reload();
-          }
-        })
-        .catch(() => {});
-    }
-  }
-
   actualizarHoraActual();
-  verificarFechaActual();
 
   // Actualizar periódicamente cada 60s
   setInterval(actualizarHoraActual, 60000);
@@ -751,7 +717,6 @@ function fmtKwh(val: number | undefined) {
   document.addEventListener("visibilitychange", () => {
     if (!document.hidden) {
       actualizarHoraActual();
-      verificarFechaActual();
     }
   });
 </script>

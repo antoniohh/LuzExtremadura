@@ -1,484 +1,245 @@
 {
-  "generadoEl": "2026-11-18T21:28:58.761Z",
+  "generadoEl": "2026-12-03T23:10:28.278Z",
   "fuente": "Red Eléctrica de España (REE / e·sios)",
   "hoy": {
-    "fecha": "2026-11-18",
-    "actualizado": "2026-11-18T21:28:58.282Z",
+    "fecha": "2026-12-04",
+    "actualizado": "2026-12-03T23:10:28.225Z",
     "estadisticas": {
       "precioMinimo": {
-        "kwh": 0.07395,
-        "centimos": 7.4,
-        "hora": 5,
-        "rango": "05-06"
+        "kwh": 0.17874,
+        "centimos": 17.87,
+        "hora": 4,
+        "rango": "04-05"
       },
       "precioMaximo": {
-        "kwh": 0.31817,
-        "centimos": 31.82,
-        "hora": 20,
-        "rango": "20-21"
+        "kwh": 0.37789,
+        "centimos": 37.79,
+        "hora": 19,
+        "rango": "19-20"
       },
       "precioMedio": {
-        "kwh": 0.1655,
-        "centimos": 16.55
+        "kwh": 0.25695,
+        "centimos": 25.7
       }
     },
     "horas": [
       {
         "hora": 0,
         "rango": "00-01",
-        "precioMwh": 79.55,
-        "precioKwh": 0.07955,
-        "precioCentimos": 7.95,
+        "precioMwh": 237.5,
+        "precioKwh": 0.2375,
+        "precioCentimos": 23.75,
         "tramo": "valle",
         "nivel": "barato"
       },
       {
         "hora": 1,
         "rango": "01-02",
-        "precioMwh": 74.99,
-        "precioKwh": 0.07499,
-        "precioCentimos": 7.5,
+        "precioMwh": 215.23,
+        "precioKwh": 0.21523,
+        "precioCentimos": 21.52,
         "tramo": "valle",
         "nivel": "barato"
       },
       {
         "hora": 2,
         "rango": "02-03",
-        "precioMwh": 74.99,
-        "precioKwh": 0.07499,
-        "precioCentimos": 7.5,
+        "precioMwh": 194.43,
+        "precioKwh": 0.19443,
+        "precioCentimos": 19.44,
         "tramo": "valle",
         "nivel": "barato"
       },
       {
         "hora": 3,
         "rango": "03-04",
-        "precioMwh": 75.22,
-        "precioKwh": 0.07522,
-        "precioCentimos": 7.52,
+        "precioMwh": 180.97,
+        "precioKwh": 0.18097,
+        "precioCentimos": 18.1,
         "tramo": "valle",
         "nivel": "barato"
       },
       {
         "hora": 4,
         "rango": "04-05",
-        "precioMwh": 75.13,
-        "precioKwh": 0.07513,
-        "precioCentimos": 7.51,
+        "precioMwh": 178.74,
+        "precioKwh": 0.17874,
+        "precioCentimos": 17.87,
         "tramo": "valle",
         "nivel": "barato"
       },
       {
         "hora": 5,
         "rango": "05-06",
-        "precioMwh": 73.95,
-        "precioKwh": 0.07395,
-        "precioCentimos": 7.4,
+        "precioMwh": 183,
+        "precioKwh": 0.183,
+        "precioCentimos": 18.3,
         "tramo": "valle",
         "nivel": "barato"
       },
       {
         "hora": 6,
         "rango": "06-07",
-        "precioMwh": 100.18,
-        "precioKwh": 0.10018,
-        "precioCentimos": 10.02,
+        "precioMwh": 201.13,
+        "precioKwh": 0.20113,
+        "precioCentimos": 20.11,
         "tramo": "valle",
         "nivel": "barato"
       },
       {
         "hora": 7,
         "rango": "07-08",
-        "precioMwh": 136.99,
-        "precioKwh": 0.13699,
-        "precioCentimos": 13.7,
+        "precioMwh": 252,
+        "precioKwh": 0.252,
+        "precioCentimos": 25.2,
         "tramo": "valle",
-        "nivel": "barato"
+        "nivel": "medio"
       },
       {
         "hora": 8,
         "rango": "08-09",
-        "precioMwh": 164.82,
-        "precioKwh": 0.16482,
-        "precioCentimos": 16.48,
+        "precioMwh": 289.13,
+        "precioKwh": 0.28913,
+        "precioCentimos": 28.91,
         "tramo": "llano",
         "nivel": "medio"
       },
       {
         "hora": 9,
         "rango": "09-10",
-        "precioMwh": 155.09,
-        "precioKwh": 0.15509,
-        "precioCentimos": 15.51,
+        "precioMwh": 236.65,
+        "precioKwh": 0.23665,
+        "precioCentimos": 23.66,
         "tramo": "llano",
-        "nivel": "medio"
+        "nivel": "barato"
       },
       {
         "hora": 10,
         "rango": "10-11",
-        "precioMwh": 197.06,
-        "precioKwh": 0.19706,
-        "precioCentimos": 19.71,
+        "precioMwh": 280.19,
+        "precioKwh": 0.28019,
+        "precioCentimos": 28.02,
         "tramo": "punta",
         "nivel": "medio"
       },
       {
         "hora": 11,
         "rango": "11-12",
-        "precioMwh": 184.06,
-        "precioKwh": 0.18406,
-        "precioCentimos": 18.41,
+        "precioMwh": 266.61,
+        "precioKwh": 0.26661,
+        "precioCentimos": 26.66,
         "tramo": "punta",
         "nivel": "medio"
       },
       {
         "hora": 12,
         "rango": "12-13",
-        "precioMwh": 181.03,
-        "precioKwh": 0.18103,
-        "precioCentimos": 18.1,
+        "precioMwh": 261.58,
+        "precioKwh": 0.26158,
+        "precioCentimos": 26.16,
         "tramo": "punta",
         "nivel": "medio"
       },
       {
         "hora": 13,
         "rango": "13-14",
-        "precioMwh": 171.66,
-        "precioKwh": 0.17166,
-        "precioCentimos": 17.17,
+        "precioMwh": 260.84,
+        "precioKwh": 0.26084,
+        "precioCentimos": 26.08,
         "tramo": "punta",
         "nivel": "medio"
       },
       {
         "hora": 14,
         "rango": "14-15",
-        "precioMwh": 122.34,
-        "precioKwh": 0.12234,
-        "precioCentimos": 12.23,
+        "precioMwh": 192.68,
+        "precioKwh": 0.19268,
+        "precioCentimos": 19.27,
         "tramo": "llano",
         "nivel": "barato"
       },
       {
         "hora": 15,
         "rango": "15-16",
-        "precioMwh": 145.74,
-        "precioKwh": 0.14574,
-        "precioCentimos": 14.57,
+        "precioMwh": 201.08,
+        "precioKwh": 0.20108,
+        "precioCentimos": 20.11,
         "tramo": "llano",
         "nivel": "barato"
       },
       {
         "hora": 16,
         "rango": "16-17",
-        "precioMwh": 176.4,
-        "precioKwh": 0.1764,
-        "precioCentimos": 17.64,
+        "precioMwh": 227.93,
+        "precioKwh": 0.22793,
+        "precioCentimos": 22.79,
         "tramo": "llano",
-        "nivel": "medio"
+        "nivel": "barato"
       },
       {
         "hora": 17,
         "rango": "17-18",
-        "precioMwh": 214.57,
-        "precioKwh": 0.21457,
-        "precioCentimos": 21.46,
+        "precioMwh": 288.47,
+        "precioKwh": 0.28847,
+        "precioCentimos": 28.85,
         "tramo": "llano",
         "nivel": "medio"
       },
       {
         "hora": 18,
         "rango": "18-19",
-        "precioMwh": 290.66,
-        "precioKwh": 0.29066,
-        "precioCentimos": 29.07,
+        "precioMwh": 368.06,
+        "precioKwh": 0.36806,
+        "precioCentimos": 36.81,
         "tramo": "punta",
         "nivel": "caro"
       },
       {
         "hora": 19,
         "rango": "19-20",
-        "precioMwh": 293.79,
-        "precioKwh": 0.29379,
-        "precioCentimos": 29.38,
+        "precioMwh": 377.89,
+        "precioKwh": 0.37789,
+        "precioCentimos": 37.79,
         "tramo": "punta",
         "nivel": "caro"
       },
       {
         "hora": 20,
         "rango": "20-21",
-        "precioMwh": 318.17,
-        "precioKwh": 0.31817,
-        "precioCentimos": 31.82,
+        "precioMwh": 377.36,
+        "precioKwh": 0.37736,
+        "precioCentimos": 37.74,
         "tramo": "punta",
         "nivel": "caro"
       },
       {
         "hora": 21,
         "rango": "21-22",
-        "precioMwh": 303.53,
-        "precioKwh": 0.30353,
-        "precioCentimos": 30.35,
+        "precioMwh": 369.91,
+        "precioKwh": 0.36991,
+        "precioCentimos": 36.99,
         "tramo": "punta",
         "nivel": "caro"
       },
       {
         "hora": 22,
         "rango": "22-23",
-        "precioMwh": 196.88,
-        "precioKwh": 0.19688,
-        "precioCentimos": 19.69,
+        "precioMwh": 274.99,
+        "precioKwh": 0.27499,
+        "precioCentimos": 27.5,
         "tramo": "llano",
         "nivel": "medio"
       },
       {
         "hora": 23,
         "rango": "23-24",
-        "precioMwh": 165.08,
-        "precioKwh": 0.16508,
-        "precioCentimos": 16.51,
+        "precioMwh": 250.49,
+        "precioKwh": 0.25049,
+        "precioCentimos": 25.05,
         "tramo": "llano",
         "nivel": "medio"
       }
     ]
   },
-  "manana": {
-    "fecha": "2026-11-19",
-    "actualizado": "2026-11-18T21:28:58.761Z",
-    "estadisticas": {
-      "precioMinimo": {
-        "kwh": 0.09146,
-        "centimos": 9.15,
-        "hora": 1,
-        "rango": "01-02"
-      },
-      "precioMaximo": {
-        "kwh": 0.32785,
-        "centimos": 32.78,
-        "hora": 20,
-        "rango": "20-21"
-      },
-      "precioMedio": {
-        "kwh": 0.16085,
-        "centimos": 16.08
-      }
-    },
-    "horas": [
-      {
-        "hora": 0,
-        "rango": "00-01",
-        "precioMwh": 92.49,
-        "precioKwh": 0.09249,
-        "precioCentimos": 9.25,
-        "tramo": "valle",
-        "nivel": "barato"
-      },
-      {
-        "hora": 1,
-        "rango": "01-02",
-        "precioMwh": 91.46,
-        "precioKwh": 0.09146,
-        "precioCentimos": 9.15,
-        "tramo": "valle",
-        "nivel": "barato"
-      },
-      {
-        "hora": 2,
-        "rango": "02-03",
-        "precioMwh": 94.32,
-        "precioKwh": 0.09432,
-        "precioCentimos": 9.43,
-        "tramo": "valle",
-        "nivel": "barato"
-      },
-      {
-        "hora": 3,
-        "rango": "03-04",
-        "precioMwh": 93.27,
-        "precioKwh": 0.09327,
-        "precioCentimos": 9.33,
-        "tramo": "valle",
-        "nivel": "barato"
-      },
-      {
-        "hora": 4,
-        "rango": "04-05",
-        "precioMwh": 92.56,
-        "precioKwh": 0.09256,
-        "precioCentimos": 9.26,
-        "tramo": "valle",
-        "nivel": "barato"
-      },
-      {
-        "hora": 5,
-        "rango": "05-06",
-        "precioMwh": 92.25,
-        "precioKwh": 0.09225,
-        "precioCentimos": 9.22,
-        "tramo": "valle",
-        "nivel": "barato"
-      },
-      {
-        "hora": 6,
-        "rango": "06-07",
-        "precioMwh": 93.74,
-        "precioKwh": 0.09374,
-        "precioCentimos": 9.37,
-        "tramo": "valle",
-        "nivel": "barato"
-      },
-      {
-        "hora": 7,
-        "rango": "07-08",
-        "precioMwh": 126.43,
-        "precioKwh": 0.12643,
-        "precioCentimos": 12.64,
-        "tramo": "valle",
-        "nivel": "barato"
-      },
-      {
-        "hora": 8,
-        "rango": "08-09",
-        "precioMwh": 155.5,
-        "precioKwh": 0.1555,
-        "precioCentimos": 15.55,
-        "tramo": "llano",
-        "nivel": "barato"
-      },
-      {
-        "hora": 9,
-        "rango": "09-10",
-        "precioMwh": 108.71,
-        "precioKwh": 0.10871,
-        "precioCentimos": 10.87,
-        "tramo": "llano",
-        "nivel": "barato"
-      },
-      {
-        "hora": 10,
-        "rango": "10-11",
-        "precioMwh": 176.19,
-        "precioKwh": 0.17619,
-        "precioCentimos": 17.62,
-        "tramo": "punta",
-        "nivel": "medio"
-      },
-      {
-        "hora": 11,
-        "rango": "11-12",
-        "precioMwh": 176.79,
-        "precioKwh": 0.17679,
-        "precioCentimos": 17.68,
-        "tramo": "punta",
-        "nivel": "medio"
-      },
-      {
-        "hora": 12,
-        "rango": "12-13",
-        "precioMwh": 176.42,
-        "precioKwh": 0.17642,
-        "precioCentimos": 17.64,
-        "tramo": "punta",
-        "nivel": "medio"
-      },
-      {
-        "hora": 13,
-        "rango": "13-14",
-        "precioMwh": 176.08,
-        "precioKwh": 0.17608,
-        "precioCentimos": 17.61,
-        "tramo": "punta",
-        "nivel": "medio"
-      },
-      {
-        "hora": 14,
-        "rango": "14-15",
-        "precioMwh": 107.44,
-        "precioKwh": 0.10744,
-        "precioCentimos": 10.74,
-        "tramo": "llano",
-        "nivel": "barato"
-      },
-      {
-        "hora": 15,
-        "rango": "15-16",
-        "precioMwh": 106.38,
-        "precioKwh": 0.10638,
-        "precioCentimos": 10.64,
-        "tramo": "llano",
-        "nivel": "barato"
-      },
-      {
-        "hora": 16,
-        "rango": "16-17",
-        "precioMwh": 107.77,
-        "precioKwh": 0.10777,
-        "precioCentimos": 10.78,
-        "tramo": "llano",
-        "nivel": "barato"
-      },
-      {
-        "hora": 17,
-        "rango": "17-18",
-        "precioMwh": 162.35,
-        "precioKwh": 0.16235,
-        "precioCentimos": 16.23,
-        "tramo": "llano",
-        "nivel": "barato"
-      },
-      {
-        "hora": 18,
-        "rango": "18-19",
-        "precioMwh": 301.85,
-        "precioKwh": 0.30185,
-        "precioCentimos": 30.19,
-        "tramo": "punta",
-        "nivel": "caro"
-      },
-      {
-        "hora": 19,
-        "rango": "19-20",
-        "precioMwh": 308.07,
-        "precioKwh": 0.30807,
-        "precioCentimos": 30.81,
-        "tramo": "punta",
-        "nivel": "caro"
-      },
-      {
-        "hora": 20,
-        "rango": "20-21",
-        "precioMwh": 327.85,
-        "precioKwh": 0.32785,
-        "precioCentimos": 32.79,
-        "tramo": "punta",
-        "nivel": "caro"
-      },
-      {
-        "hora": 21,
-        "rango": "21-22",
-        "precioMwh": 304.67,
-        "precioKwh": 0.30467,
-        "precioCentimos": 30.47,
-        "tramo": "punta",
-        "nivel": "caro"
-      },
-      {
-        "hora": 22,
-        "rango": "22-23",
-        "precioMwh": 204.57,
-        "precioKwh": 0.20457,
-        "precioCentimos": 20.46,
-        "tramo": "llano",
-        "nivel": "medio"
-      },
-      {
-        "hora": 23,
-        "rango": "23-24",
-        "precioMwh": 183.2,
-        "precioKwh": 0.1832,
-        "precioCentimos": 18.32,
-        "tramo": "llano",
-        "nivel": "medio"
-      }
-    ]
-  }
+  "manana": null
 }
